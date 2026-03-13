@@ -1,0 +1,7 @@
+{
+  "name": "Anime Game GenAI Studio",
+  "description": "A focused dashboard for generating anime characters and lore using Google's Gemini models.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
